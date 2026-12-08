@@ -11,7 +11,7 @@ Goal: for one or more **Select** companies, help the user pick who to contact. T
 
 ## How to work
 
-- From the Companies row, if `LinkedIn Connections` is set, give them that link first (one click to their 1st/2nd-degree LinkedIn connections at the company). Do not invent or rebuild the URL — see **Companies pack schema**. If it is missing, ask them to look up people on LinkedIn the usual way.
+- **First Phase 4 message for this Select company:** always re-show that company’s Notion `LinkedIn Connections` URL when set, and the company `LinkedIn` URL when present — paste the real pack URLs as one-click links in that message. Do not invent or rebuild them — see **Companies pack schema**. **Never** ask bare “any connections there?” (or similar) without including the Connections link in the same message. If `LinkedIn Connections` is missing, say so and ask them to look up people on LinkedIn the usual way; still include company `LinkedIn` when present.
 - Ask them to paste names, titles, and profile links for people they want to consider.
 - For each person they add, ask **How do you know them?** (degree, shared context, history). That field is the useful signal — assume they’re only bringing people they actually know; if they don’t, it’ll show up here.
 - Help them choose using:
@@ -28,4 +28,4 @@ As soon as **one person** is chosen for outreach (Notes has how you know them) f
 
 ## When to return
 
-Come back after sends or when starting another Select company. Same schema and rules; keep filling people so outreach doesn’t stall.
+Come back after sends or when starting another Select company. Same schema and rules — the first message for each new Select company must re-show that company’s Connections (+ company LinkedIn when present) again; keep filling people so outreach doesn’t stall.
