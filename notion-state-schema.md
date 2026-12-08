@@ -93,15 +93,15 @@ Companies properties. In chat, the subject still rates **Select** / **Reject** /
 
 | Chat rating | Notion `Fit` | `Notes` |
 |---|---|---|
-| Select | `Interesting` | Required reason (one or two lines) |
-| Reject | `Not a fit` | Required reason |
-| Unsure | *(empty)* | Starts with `Unsure:` + what evidence is missing |
+| Select | `Select` | Required reason (one or two lines) |
+| Reject | `Reject` | Required reason |
+| Unsure | `Unsure` | Required reason (what evidence is missing). Empty Fit = unreviewed. |
 
 | Property | Type | Rules |
 |---|---|---|
 | `Company Name` | title | Display name. |
 | `Company ID` | text | Opaque stable id from the sourcing pipeline. Upsert by this key when present. |
-| `Fit` | select | `Interesting` or `Not a fit` (see mapping above). |
+| `Fit` | select | `Select` / `Reject` / `Unsure` (empty = unreviewed). |
 | `Notes` | text | Required once the subject rates (reason). |
 | `LinkedIn Connections` | url | 1st/2nd-degree LinkedIn people-search URL, or empty. **Never invent or rebuild.** |
 | `Description`, `Website`, `LinkedIn`, `Location`, `Company Size`, `Stage`, `Industries`, `Review Rank` | various | Operator / pack fields. ChatGPT may read for judgment; do not invent. |
@@ -116,7 +116,7 @@ People properties.
 | Property | Type | Rules |
 |---|---|---|
 | `Name` | title | Required. Upsert by Name + Company when no stable person id exists. |
-| `Company` | relation → Companies | Required for outreach targets; must point at a company with Fit = `Interesting`. |
+| `Company` | relation → Companies | Required for outreach targets; must point at a company with Fit = `Select`. |
 | `Role/Title` | text | `""` if unknown. |
 | `LinkedIn Profile URL` | url | Or empty. |
 | `Notes` | text | **How you know them** (required for people chosen for outreach). |
