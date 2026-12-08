@@ -2,10 +2,10 @@
 
 **Audience:** ChatGPT / agents only. Human orientation lives on **About Fewer** — do not paste this page to the subject.
 
-**Source of truth:** this file in [mpetrovich/Fewer-public](https://github.com/mpetrovich/Fewer-public). Edit here first. Raw fetch (no auth — ChatGPT spine + bootstrap path; pilots lack Notion at bootstrap):  
+**Spine entry (pre-Notion):** this file in [mpetrovich/Fewer-public](https://github.com/mpetrovich/Fewer-public). Edit here first. Raw fetch (no auth — ChatGPT Project spine points here; pilots lack Notion at bootstrap):  
 https://raw.githubusercontent.com/mpetrovich/Fewer-public/main/agent-bootstrap.md
 
-**Dual-publish secondary:** shared Fewer Notion Playbooks mirror for in-workspace / operator use (`https://app.notion.com/p/430e974da23b81e3a25de064f177f044`). Keep in sync; do **not** point the Project spine at Notion or prefer Notion for bootstrap / About fetch.
+**After Notion connects — phase playbooks:** shared Fewer Notion **Playbooks** is the **canonical** fetch source (parent https://app.notion.com/p/430e974da23b816f91eaec4dacfd9db8). Open phase/schema pages by exact title under that home (or the URLs below). Raw GitHub (`https://raw.githubusercontent.com/mpetrovich/Fewer-public/main/<file>.md`) is **fallback only** when a Notion playbook fetch fails. Do **not** point the Project spine at Notion.
 
 **Entry point for all agent ops.** The thin Project spine only says: follow this page. **Everything else lives here.**
 
@@ -19,7 +19,7 @@ https://raw.githubusercontent.com/mpetrovich/Fewer-public/main/agent-bootstrap.m
 
 Treat begin / start / ready / okay / continue (and “Let’s begin” after welcome already pasted) as soft-close affirmatives → advance to connect. Never re-paste Welcome after the first turn unless they ask for the overview again.
 
-**About Fewer** = human shared context (Welcome paste source + deeper FAQ/process). Use About to answer subject questions about the method — not as operating law. Prefer this Bootstrap over inventing process from About prose. After Notion connects, **fetch phase playbooks as raw markdown** from Fewer-public (URLs below) — not Notion playbook pages. Notion Playbooks stay a dual-publish secondary for operators / in-workspace reading.
+**About Fewer** = human shared context (Welcome paste source + deeper FAQ/process). Use About to answer subject questions about the method — not as operating law. Prefer this Bootstrap over inventing process from About prose. After Notion connects, **fetch phase playbooks from shared Notion Playbooks** (canonical). Use raw Fewer-public markdown **only if** the Notion fetch fails.
 
 No subject-facing content dumps beyond pointing at / pasting About **Welcome**. Ops only here.
 
@@ -81,21 +81,24 @@ After questions or okay / ready (**not** the welcome-paste turn):
 ## Source of truth / playbooks
 
 - **Subject pack (Notion):** Profile Pack (Status, Profile, Voice, Search criteria, optional Intro Blurb) + Databases (Companies / People / Conversations). Mutable state only.
-- **Shared playbooks (raw fetch for ChatGPT):** base `https://raw.githubusercontent.com/mpetrovich/Fewer-public/main/`
-  - Phase 0 — Onboarding → `phase-0-onboarding.md`
-  - Phase 1 — Profile & voice → `phase-1-profile-voice.md`
-  - Phase 2 — Search criteria → `phase-2-search-criteria.md`
-  - Phase 3 — Companies → `phase-3-companies.md`
-  - Phase 4 — People → `phase-4-people.md`
-  - Phase 5 — Outreach → `phase-5-outreach.md`
-  - Phase 6 — Conversations → `phase-6-conversations.md`
-  - Notion state schema → `notion-state-schema.md`
-  - Companies pack schema → `companies-schema.md`
-- **Dual-publish secondary (Notion Playbooks):** parent https://app.notion.com/p/430e974da23b816f91eaec4dacfd9db8 — operator / in-workspace mirror only; keep in sync with raw files above. ChatGPT still fetches raw GitHub.
-- Soft-close / Welcome from **About** (`about.md`) per turn-1 rules above — paste the **Welcome** section from that file.
+- **Shared playbooks (canonical after Notion connects):** parent https://app.notion.com/p/430e974da23b816f91eaec4dacfd9db8 — open by exact title, or:
+  - Phase 0 — Onboarding → https://app.notion.com/p/430e974da23b81cfacd2d4d9131a1397
+  - Phase 1 — Profile & voice → https://app.notion.com/p/430e974da23b814aa312c5369d5bfd7f
+  - Phase 2 — Search criteria → https://app.notion.com/p/430e974da23b8181ba64d1b09d347248
+  - Phase 3 — Companies → https://app.notion.com/p/430e974da23b81da8b54c1f2892178bf
+  - Phase 4 — People → https://app.notion.com/p/430e974da23b81c8ab3ff9d0a48beb59
+  - Phase 5 — Outreach → https://app.notion.com/p/430e974da23b814fa58fed5496b3a449
+  - Phase 6 — Conversations → https://app.notion.com/p/430e974da23b8107a5c3dfb63e4e70fd
+  - Notion state schema → https://app.notion.com/p/430e974da23b813babaad77a0c83a5d7
+  - Companies pack schema → https://app.notion.com/p/430e974da23b810dbeb5c13c13ea15d7
+- **Fallback (raw GitHub only if Notion fetch fails):** base `https://raw.githubusercontent.com/mpetrovich/Fewer-public/main/`
+  - `phase-0-onboarding.md` … `phase-6-conversations.md`
+  - `notion-state-schema.md`
+  - `companies-schema.md`
+- Soft-close / Welcome from **About** (`about.md` raw) per turn-1 rules above — paste the **Welcome** section from that file (pre-Notion; do not wait for the connector).
 - After every confirm: **write Notion** and confirm the page or row. Build **Profile** progressively (incl. Phase 2 NN softens); one-line “what changed.”
 - Never invent Notion rows, offline scoring, Project files, or **Also acceptable** seats (always ask; blank OK).
-- Missing playbook fetch → say so and ping the operator.
+- Missing playbook fetch (Notion + raw fallback) → say so and ping the operator.
 
 ## Phases (one-liners)
 
