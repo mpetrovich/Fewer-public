@@ -43,7 +43,7 @@ Fill every section that has data. **Omit only empty optional fields** (links lin
 Evidence rules (bind every card):
 
 - Ground **Potential fit** and **Concerns** only in Notion pack fields plus Search criteria Soft heuristics **when those heuristics map to known pack facts**.
-- Prefer pack **Website** / **LinkedIn** / **LinkedIn Connections** only. Do **not** invent external research (YC profile scraping, favicons, citation chips, `utm_` tracking links, or other off-pack sources) unless that URL/fact is already on the Notion row.
+- Prefer pack **Website** / **LinkedIn** / **LinkedIn Connections** only. Do **not** invent external research (YC profile scraping, favicons, citation chips, `utm_` tracking links, or other off-pack sources) unless that URL/fact is already on the Notion row. `LinkedIn Connections` is a People-search `currentCompany` URL when present — **never** invent or substitute `https://www.linkedin.com/company/.../people/`.
 - **Concerns** = real concerns supported by known facts. Do **not** pad with missing Hard-filter evidence (remote, compensation floor, full-time opening, etc.) or other “can’t establish…” gaps.
 - Stay impartial: no recommendation, verdict, or bias before the user answers. Close only with the locked ask below.
 

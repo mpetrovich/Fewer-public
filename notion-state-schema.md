@@ -104,7 +104,7 @@ Companies properties. In chat, the subject still rates **Select** / **Reject** /
 | `Company ID` | text | Opaque stable id from the sourcing pipeline. Upsert by this key when present. |
 | `Fit` | select | `Select` / `Reject` / `Unsure` (empty = unreviewed). |
 | `Notes` | text | Required once the subject rates (reason). |
-| `LinkedIn Connections` | url | 1st/2nd-degree LinkedIn people-search URL, or empty. **Never invent or rebuild.** |
+| `LinkedIn Connections` | url | 1st/2nd-degree LinkedIn People-search URL (`…/search/results/people/?currentCompany=%5B%22{id}%22%5D…`), or empty. **Never invent or rebuild this property.** Never substitute `https://www.linkedin.com/company/.../people/`. |
 | `Description`, `Website`, `LinkedIn`, `Location`, `Company Size`, `Stage`, `Industries`, `Review Rank` | various | Operator / pack fields. ChatGPT may read for judgment; do not invent. |
 | `Company Contacts` | relation → People | Optional; keep in sync when useful. |
 
