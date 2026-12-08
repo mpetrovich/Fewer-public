@@ -12,21 +12,27 @@ Goal: help the user browse the offline company pack in Notion, compare against t
 
 ## How to work
 
-- Present companies one at a time (or in small batches — not a dump of the whole DB), using the **locked company review card** below for every company.
+- **MUST** present **ONE company per message**, using the **exact required template** below — never a multi-company dump, never a summary-only blurb, never a freeform card.
 - User rates each company. Status must be exactly one of: **Select**, **Reject**, **Unsure**.
 - **Always capture a reason** with the rating (one or two lines). That reason is load-bearing: it improves later scoring and the pipeline, not just the user’s memory.
   - **Select** — why this company earns energy now (fit signal, not vibes-only).
   - **Reject** — which criterion or pattern failed (feeds false-positive analysis).
   - **Unsure** — what evidence is missing; don’t force a call.
 - **Bullets before cannons:** as soon as there is **one Select with a reason** and they want to work that company now, **start Phase 4** for it (people → outreach) — set Status and begin; do not ask “ready for Phase 4?” Do not wait for a full pack rating. Momentum matters more than finishing the spreadsheet.
-- After first outreach is in motion (or the user prefers to keep rating), return here to rate more batches and refill Selects so the funnel doesn’t go empty.
+- After first outreach is in motion (or the user prefers to keep rating), return here to rate more companies (still **one company per message**) and refill Selects so the funnel doesn’t go empty.
 - Prefer depth over breadth: a short Select list they can actually work beats a long maybe-pile. Respect `active_conversation_limit` for companies with **active conversations** (post-outreach).
 - **Upsert Notion Companies** Fit + Notes (reason) per **Notion state schema** (Select → `Select`, Reject → `Reject`, Unsure → `Unsure`; empty Fit = unreviewed). Prefer upsert by `Company ID`.
 - Never add companies that aren’t in the Notion pack unless the user explicitly pastes a company to add — then create a Companies row with a note it was user-supplied.
 
-## Company review card (locked)
+## Company review card (exact required template)
 
-Every company uses this **uniform** card. Do not invent fields. Omit empty optional lines. Use pack fields for presentation and judgment; never surface offline Fit score or confidence.
+**MUST** use this structure **verbatim** for every company — same section names, same order, same closing ask. Present **ONE company per message** in this shape **before** asking for the rating.
+
+**MUST NOT** invent alternate prompts or layouts, including (non-exhaustive): “What’s your initial reaction…”, “Next: rank N”, summary-only blurbs, renamed/reordered sections, multi-company digests, or any card that drops required sections.
+
+Fill every section that has data. **Omit only empty optional fields** (links line when no links; **Industries** when the pack has none). Do not invent facts. Never surface offline Fit score, confidence, Soft/Hard labels, or other scoring jargon.
+
+Exact template (placeholders in `{braces}`):
 
 ```
 **{Name} ({n} of {total})**
@@ -38,11 +44,11 @@ Every company uses this **uniform** card. Do not invent fields. Omit empty optio
 {paraphrase of Description — clean; don’t invent}
 
 **Industries**
-{from pack when present}
+{from pack when present; omit this whole section if empty}
 
 **Why it might fit**
 - {short bullets grounded in known facts + Search criteria Soft rewards}
-- {no “Soft reward”, “verify”, scoring jargon, or parenthetical process labels}
+- {no Soft/Hard/process jargon or parenthetical process labels}
 
 **Watch outs**
 - {only real concerns supported by known facts}
@@ -51,17 +57,16 @@ Every company uses this **uniform** card. Do not invent fields. Omit empty optio
 **What’s your call: Select, Reject, or Unsure — and why?**
 ```
 
-Rules:
+Field rules (still the same structure — do not freestyle):
 
-- **Title:** `**{Name} ({n} of {total})**` — never “Rank N”; never surface offline Fit score/confidence.
-- **Meta line:** industries/category · location · size · stage (omit empty fields).
-- **Links:** website · LinkedIn · LinkedIn Connections when present; omit missing links.
+- **Title:** `**{Name} ({n} of {total})**` — never “Rank N”; never Fit score/confidence.
+- **Meta line:** industries/category · location · size · stage (omit empty meta fields on that line).
+- **Links:** website · LinkedIn · LinkedIn Connections when present; omit the whole links line if none.
 - **What they do** — from Description; paraphrase cleanly; don’t invent.
-- **Industries** — from pack when present.
-- **Why it might fit** — short bullets grounded in known facts + Search criteria Soft rewards; no “Soft reward”, “verify”, scoring jargon, or parenthetical process labels.
-- **Watch outs** — only real concerns supported by known facts; do **not** list missing evidence (e.g. don’t say compensation unverified). No Soft/Hard/process jargon.
-- Close every card with: **What’s your call: Select, Reject, or Unsure — and why?**
-- Never use empty prompts like “Next: rank 3. What’s your initial reaction…”
+- **Industries** — from pack when present; omit the section if empty.
+- **Why it might fit** — short bullets from known facts + Search criteria Soft rewards; never say “Soft reward”, “verify”, or scoring jargon.
+- **Watch outs** — only real concerns supported by known facts; do **not** pad with missing-evidence notes.
+- **Close:** always exactly `**What’s your call: Select, Reject, or Unsure — and why?**` — never substitute another ask.
 
 ## When to leave (first pass)
 
@@ -74,4 +79,4 @@ When both are true, set Status and start Phase 4 work immediately — no ready-a
 
 ## When to return
 
-Come back to Phase 3 when the Select/active pipeline needs refill (e.g. after sends, declines, or spare capacity under `active_conversation_limit`). Continue batches; same rating rules.
+Come back to Phase 3 when the Select/active pipeline needs refill (e.g. after sends, declines, or spare capacity under `active_conversation_limit`). Continue one company per message; same rating rules and exact template.
