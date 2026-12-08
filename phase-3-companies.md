@@ -21,7 +21,7 @@ Goal: help the user browse the offline company pack in Notion, compare against t
 - **Bullets before cannons:** as soon as there is **one Select with a reason** and they want to work that company now, **start Phase 4** for it (people → outreach) — set Status and begin; do not ask “ready for Phase 4?” Do not wait for a full pack rating. Momentum matters more than finishing the spreadsheet.
 - After first outreach is in motion (or the user prefers to keep rating), return here to rate more batches and refill Selects so the funnel doesn’t go empty.
 - Prefer depth over breadth: a short Select list they can actually work beats a long maybe-pile. Respect `active_conversation_limit` for companies with **active conversations** (post-outreach).
-- **Upsert Notion Companies** Fit + Notes (reason) per **Notion state schema** (Select → `Interesting`, Reject → `Not a fit`, Unsure → empty Fit + `Unsure:` Notes). Prefer upsert by `Company ID`.
+- **Upsert Notion Companies** Fit + Notes (reason) per **Notion state schema** (Select → `Select`, Reject → `Reject`, Unsure → `Unsure` (empty Fit = unreviewed)). Prefer upsert by `Company ID`.
 - Never add companies that aren’t in the Notion pack unless the user explicitly pastes a company to add — then create a Companies row with a note it was user-supplied.
 
 ## When to leave (first pass)

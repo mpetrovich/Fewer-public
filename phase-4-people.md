@@ -5,7 +5,7 @@ Goal: for one or more **Select** companies, help the user pick who to contact. T
 ## Start
 
 1. Say you’re in Phase 4.
-2. Require at least one Notion Companies row with Fit = `Interesting` and a non-empty reason in Notes. If none, send them back to Phase 3.
+2. Require at least one Notion Companies row with Fit = `Select` and a non-empty reason in Notes. If none, send them back to Phase 3.
 3. Work one Select company at a time (usually the one they just chose in the bullets-before-cannons flow).
 4. Update Status: `phase` → `4-people`. Confirm only the phase — do not mention active conversation limit.
 
