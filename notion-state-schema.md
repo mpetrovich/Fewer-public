@@ -36,6 +36,7 @@ Operator seeds the subject’s Profile Pack + Databases and invites the subject 
 3. Upsert only properties defined here (match the subject’s live pack DBs).
 4. Do not store full message bodies in Notion properties. Short Notes / reasons only.
 5. **Phase-move Status upserts:** update Phase (and Notes if needed). When confirming to the user, say only the new phase — never restate Active conversation limit unless the current phase playbook is enforcing capacity (Phases 3 / 5 / 6).
+6. **People `Company` relation:** on every People upsert, set `Company` to the exact Companies page URL for the Select company currently being worked. Never omit; never invent page ids. Re-fetch and verify the relation resolves before continuing.
 
 ## How ChatGPT finds Status
 
@@ -116,7 +117,7 @@ People properties.
 | Property | Type | Rules |
 |---|---|---|
 | `Name` | title | Required. Upsert by Name + Company when no stable person id exists. |
-| `Company` | relation → Companies | Required for outreach targets; must point at a company with Fit = `Select`. |
+| `Company` | relation → Companies | **Required on every People upsert.** Must be the exact Companies page URL for the Select company currently being worked (Fit = `Select`). Never leave empty; never invent or guess page ids — copy from the live Companies row. After write, re-fetch and confirm the relation resolves to that company. |
 | `Role/Title` | text | `""` if unknown. |
 | `LinkedIn Profile URL` | url | Or empty. |
 | `Notes` | text | **How you know them** (required for people chosen for outreach). |

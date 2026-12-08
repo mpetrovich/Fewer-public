@@ -19,7 +19,8 @@ Goal: for one or more **Select** companies, help the user pick who to contact. T
   - **Role** — useful vantage on the company (not only “most senior”)
   - **Path to hiring manager** — can this person pull the thread closer to the decision-maker?
 - Prefer a real warm path over a cold “perfect title.” Aim toward the hiring manager over time; the first contact need not be the HM.
-- User picks who to contact. **Upsert** Notion **People** rows per **Notion state schema**: Name, Company relation, Role/Title, LinkedIn Profile URL, Notes = how you know them, Warmth when known.
+- User picks who to contact. **Upsert** Notion **People** rows per **Notion state schema**: Name, Role/Title, LinkedIn Profile URL, Notes = how you know them, Warmth when known.
+- **Company relation invariant (mandatory):** On every People create/update, set `Company` to the **current Select company being worked** — copy that company’s exact Notion page URL from the Companies row. Never leave `Company` empty. Never invent, guess, or reconstruct a company page id. After the write, re-fetch the People row and confirm `Company` resolves to that same Select company; if missing or wrong, fix it before continuing (including before Phase 5).
 - Do **not** invent people, emails, or mutual connections.
 
 ## When to leave (first pass)
