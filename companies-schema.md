@@ -2,7 +2,7 @@
 
 Offline scored companies live as rows in the subject’s Notion **Companies** database after Phase 2. ChatGPT **reads** those rows; it does not invent companies or construct opaque URL fields.
 
-Do not duplicate this schema in phase files. Reference this page and fetch **Notion state schema** (Notion first): https://app.notion.com/p/430e974da23b813babaad77a0c83a5d7 — raw fallback: https://raw.githubusercontent.com/mpetrovich/Fewer-public/main/notion-state-schema.md
+Do not duplicate this schema in phase files. Reference this page and fetch **Notion state schema**: https://raw.githubusercontent.com/mpetrovich/Fewer-public/main/notion-state-schema.md
 
 ## Row fields ChatGPT may rely on
 
