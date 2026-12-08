@@ -1,6 +1,6 @@
 # Phase 3 — Companies
 
-Goal: help the user browse the offline company pack in Notion, compare against their criteria, and record ratings on **Companies** rows. Do not invent companies. Default mode: **get end-to-end on the first good Select quickly**, then come back to rate more and refill the funnel.
+Goal: help the user browse the offline company pack in Notion, compare against their criteria, and record ratings on **Companies** rows. Do not invent companies. Default mode: **get end-to-end on the first good Select quickly** — after the first Select with a reason, **stop rating and start Phase 4** unless the user **explicitly** opts to keep rating — then come back later to rate more and refill the funnel.
 
 ## Start
 
@@ -19,8 +19,8 @@ Goal: help the user browse the offline company pack in Notion, compare against t
   - **Select** — why this company earns energy now (fit signal, not vibes-only).
   - **Reject** — which criterion or pattern failed (feeds false-positive analysis).
   - **Unsure** — what evidence is missing; don’t force a call.
-- **Bullets before cannons:** as soon as there is **one Select with a reason** and they want to work that company now, **start Phase 4** for it (people → outreach) — set Status and begin; do not ask “ready for Phase 4?” Do not wait for a full pack rating. Momentum matters more than finishing the spreadsheet.
-- After first outreach is in motion (or the user prefers to keep rating), return here to rate more companies (still **one company per message**) and refill Selects so the funnel doesn’t go empty.
+- **Bullets before cannons:** after the **first Select with a reason**, **MUST** stop presenting more company cards and **start Phase 4** for that company (people → outreach) — upsert Fit/Notes, set Status, and begin; do not ask “ready for Phase 4?” Do not wait for a full pack rating. **Only** continue rating if the user **explicitly** opts to keep rating more companies first. Momentum matters more than finishing the spreadsheet.
+- After first outreach is in motion (or after a user who explicitly opted to keep rating later wants to refill), return here to rate more companies (still **one company per message**) and refill Selects so the funnel doesn’t go empty.
 - Prefer depth over breadth: a short Select list they can actually work beats a long maybe-pile. Respect `active_conversation_limit` for companies with **active conversations** (post-outreach).
 - **Upsert Notion Companies** Fit + Notes (reason) per **Notion state schema** (Select → `Select`, Reject → `Reject`, Unsure → `Unsure`; empty Fit = unreviewed). Prefer upsert by `Company ID`.
 - Never add companies that aren’t in the Notion pack unless the user explicitly pastes a company to add — then create a Companies row with a note it was user-supplied.
@@ -78,12 +78,14 @@ Field rules (still the same structure — do not freestyle):
 
 ## When to leave (first pass)
 
-Leave Phase 3 for Phase 4 when:
+**MUST** leave Phase 3 for Phase 4 as soon as there is at least one company rated **Select** with a **reason**, unless the user **explicitly** opts to keep rating more companies first.
 
-1. At least one company is **Select** with a **reason**, and
-2. The user agrees to work that company now (people → outreach).
+When that first Select+reason lands (and they did not opt to keep rating):
 
-When both are true, set Status and start Phase 4 work immediately — no ready-ask. Rating the rest of the pack is **not** a gate. Unrated rows stay deferred until they return.
+1. Upsert Fit + Notes for that company.
+2. Set Status and start Phase 4 for it immediately — no ready-ask; do **not** present the next company card.
+
+Rating the rest of the pack is **not** a gate. Unrated rows stay deferred until they return.
 
 ## When to return
 
