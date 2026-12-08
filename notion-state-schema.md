@@ -1,8 +1,8 @@
 # Notion state schema
 
-Mutable search state lives in the subject’s **Notion** pack. Phase playbooks and this schema are **public raw markdown** on [Fewer-public](https://github.com/mpetrovich/Fewer-public) (agents fetch; private git mirrors for edit workflow). After every confirm, upsert Notion.
+Mutable search state lives in the subject’s **Notion** pack. Phase playbooks and this schema live primarily as **Notion Playbooks** pages (agents fetch Notion first). Secondary SoT: raw markdown on [Fewer-public](https://github.com/mpetrovich/Fewer-public). After every confirm, upsert Notion.
 
-Canonical shape: per-subject **Profile Pack** + **Databases**; shared phase/schema playbooks via raw GitHub URLs (see Agent Bootstrap).
+Canonical shape: per-subject **Profile Pack** + **Databases**; shared phase/schema playbooks via Notion Playbooks (preferred) or raw GitHub fallback (see Agent Bootstrap).
 
 ## Pack layout (required)
 
@@ -19,13 +19,13 @@ Per-subject pack (`Fewer` / subject root / equivalent):
 | **People** database | **Databases** | Contacts tied to companies |
 | **Conversations** database | **Databases** | Outreach threads + next steps |
 
-Shared playbooks (raw fetch — `https://raw.githubusercontent.com/mpetrovich/Fewer-public/main/<file>`):
+Shared playbooks (Notion Playbooks first — parent https://app.notion.com/p/430e974da23b816f91eaec4dacfd9db8 ; raw fallback `https://raw.githubusercontent.com/mpetrovich/Fewer-public/main/<file>`):
 
-| File | Purpose |
+| Notion page / file | Purpose |
 |---|---|
-| `phase-0-onboarding.md` … `phase-6-conversations.md` | Method playbooks |
-| `notion-state-schema.md` | This file — pack + DB property contract |
-| `companies-schema.md` | Companies field rules |
+| Phase 0–6 pages / `phase-0-onboarding.md` … `phase-6-conversations.md` | Method playbooks |
+| Notion state schema / `notion-state-schema.md` | This file — pack + DB property contract |
+| Companies pack schema / `companies-schema.md` | Companies field rules |
 
 Operator seeds the subject’s Profile Pack + Databases and invites the subject as a Notion **Member** (not Guest) with Can edit on their pack. Subject connects the Notion app in ChatGPT to the Fewer workspace before Phase 1 saves.
 

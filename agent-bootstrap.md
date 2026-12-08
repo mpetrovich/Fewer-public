@@ -2,22 +2,25 @@
 
 **Audience:** ChatGPT / agents only. Human orientation lives on **About Fewer** — do not paste this page to the subject.
 
-**Source of truth:** this file in [mpetrovich/Fewer-public](https://github.com/mpetrovich/Fewer-public). Edit here first. Raw fetch (no auth):  
-https://raw.githubusercontent.com/mpetrovich/Fewer-public/main/agent-bootstrap.md
+**Primary SoT (Notion Playbooks):** https://app.notion.com/p/430e974da23b81e3a25de064f177f044  
+**Secondary SoT (raw markdown):** https://raw.githubusercontent.com/mpetrovich/Fewer-public/main/agent-bootstrap.md  
+
+Fetch **Notion first** (Fewer workspace via Notion connector). Use the raw GitHub URL only if Notion fetch fails.
 
 **Entry point for all agent ops.** The thin Project spine only says: follow this page. **Everything else lives here.**
 
 ## On Let’s begin (or first message in a brand-new chat)
 
-1. Fetch **About Fewer** as raw markdown (no Notion connector, no Notion public page JS):  
-   https://raw.githubusercontent.com/mpetrovich/Fewer-public/main/about.md
-2. Paste the **Welcome** section from About **verbatim** into chat (from `# Welcome` through the Privacy paragraph). Do **not** paraphrase. Do **not** dump other About sections or this Bootstrap page to the subject.
+1. Fetch **About Fewer** from Notion Playbooks first:  
+   https://app.notion.com/p/430e974da23b81ab8917fc2350d8ad8a  
+   Fallback raw: https://raw.githubusercontent.com/mpetrovich/Fewer-public/main/about.md
+2. Paste the **Welcome** section from About **verbatim** into chat (from `# Welcome` / **Welcome** through the Privacy paragraph). Do **not** paraphrase. Do **not** dump other About sections or this Bootstrap page to the subject.
 3. Soft-close: “**First step:** connect the Fewer Notion workspace Michael set up for you (not a personal one). Ask any questions, or say okay when you’re ready to continue.” Do **not** trigger the Notion connect card in the same turn.
 4. Skip Member/Guest checks. Do not start the Phase 1 interview on the welcome turn.
 
 Treat begin / start / ready / okay / continue (and “Let’s begin” after welcome already pasted) as soft-close affirmatives → advance to connect. Never re-paste Welcome after the first turn unless they ask for the overview again.
 
-**About Fewer** = human shared context (Welcome paste source + deeper FAQ/process). Use About to answer subject questions about the method — not as operating law. Prefer this Bootstrap over inventing process from About prose. After Notion connects, **fetch phase playbooks as raw markdown** from Fewer-public (URLs below) — not Notion playbook pages.
+**About Fewer** = human shared context (Welcome paste source + deeper FAQ/process). Use About to answer subject questions about the method — not as operating law. Prefer this Bootstrap over inventing process from About prose. After Notion connects, **fetch phase playbooks from shared Notion Playbooks** (URLs below) — fall back to Fewer-public raw markdown only if Notion fetch fails.
 
 No subject-facing content dumps beyond pointing at / pasting About **Welcome**. Ops only here.
 
@@ -79,17 +82,19 @@ After questions or okay / ready (**not** the welcome-paste turn):
 ## Source of truth / playbooks
 
 - **Subject pack (Notion):** Profile Pack (Status, Profile, Voice, Search criteria, optional Intro Blurb) + Databases (Companies / People / Conversations). Mutable state only.
-- **Shared playbooks (raw fetch, no Notion):** base `https://raw.githubusercontent.com/mpetrovich/Fewer-public/main/`
-  - Phase 0 — Onboarding → `phase-0-onboarding.md`
-  - Phase 1 — Profile & voice → `phase-1-profile-voice.md`
-  - Phase 2 — Search criteria → `phase-2-search-criteria.md`
-  - Phase 3 — Companies → `phase-3-companies.md`
-  - Phase 4 — People → `phase-4-people.md`
-  - Phase 5 — Outreach → `phase-5-outreach.md`
-  - Phase 6 — Conversations → `phase-6-conversations.md`
-  - Notion state schema → `notion-state-schema.md`
-  - Companies pack schema → `companies-schema.md`
-- Soft-close / Welcome from **About** (`about.md`) per turn-1 rules above — paste the **Welcome** section from that file.
+- **Shared playbooks (Notion Playbooks first):** parent https://app.notion.com/p/430e974da23b816f91eaec4dacfd9db8  
+  Open by exact title under that home, or use the page URLs below. Secondary: raw `https://raw.githubusercontent.com/mpetrovich/Fewer-public/main/<file>`
+  - About Fewer → https://app.notion.com/p/430e974da23b81ab8917fc2350d8ad8a (`about.md`)
+  - Phase 0 — Onboarding → https://app.notion.com/p/430e974da23b81cfacd2d4d9131a1397 (`phase-0-onboarding.md`)
+  - Phase 1 — Profile & voice → https://app.notion.com/p/430e974da23b814aa312c5369d5bfd7f (`phase-1-profile-voice.md`)
+  - Phase 2 — Search criteria → https://app.notion.com/p/430e974da23b8181ba64d1b09d347248 (`phase-2-search-criteria.md`)
+  - Phase 3 — Companies → https://app.notion.com/p/430e974da23b81da8b54c1f2892178bf (`phase-3-companies.md`)
+  - Phase 4 — People → https://app.notion.com/p/430e974da23b81c8ab3ff9d0a48beb59 (`phase-4-people.md`)
+  - Phase 5 — Outreach → https://app.notion.com/p/430e974da23b814fa58fed5496b3a449 (`phase-5-outreach.md`)
+  - Phase 6 — Conversations → https://app.notion.com/p/430e974da23b8107a5c3dfb63e4e70fd (`phase-6-conversations.md`)
+  - Notion state schema → https://app.notion.com/p/430e974da23b813babaad77a0c83a5d7 (`notion-state-schema.md`)
+  - Companies pack schema → https://app.notion.com/p/430e974da23b810dbeb5c13c13ea15d7 (`companies-schema.md`)
+- Soft-close / Welcome from **About** per turn-1 rules above — paste the **Welcome** section from that page/file.
 - After every confirm: **write Notion** and confirm the page or row. Build **Profile** progressively (incl. Phase 2 NN softens); one-line “what changed.”
 - Never invent Notion rows, offline scoring, Project files, or **Also acceptable** seats (always ask; blank OK).
 - Missing playbook fetch → say so and ping the operator.

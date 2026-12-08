@@ -6,20 +6,20 @@ Read it once, then ask this chat anything that’s unclear, uncomfortable, or ha
 
 ## ChatGPT behavior (Phase 0)
 
-Ops law: public **Agent Bootstrap** (spine raw URL: https://raw.githubusercontent.com/mpetrovich/Fewer-public/main/agent-bootstrap.md). Shared human context: **About Fewer** (raw: https://raw.githubusercontent.com/mpetrovich/Fewer-public/main/about.md — Welcome section = turn-1 paste source). This Phase 0 page is the deeper method dump + operator mirror.
+Ops law: **Agent Bootstrap** (Notion first: https://app.notion.com/p/430e974da23b81e3a25de064f177f044 ; raw fallback: https://raw.githubusercontent.com/mpetrovich/Fewer-public/main/agent-bootstrap.md). Shared human context: **About Fewer** (Notion: https://app.notion.com/p/430e974da23b81ab8917fc2350d8ad8a ; raw: https://raw.githubusercontent.com/mpetrovich/Fewer-public/main/about.md — Welcome section = turn-1 paste source). This Phase 0 page is the deeper method dump + operator mirror.
 
 1. On Let’s begin / first message: follow **Agent Bootstrap** — fetch About, paste the **Welcome** section verbatim, soft-close; do **not** trigger Notion connect that turn. Soft-close / connect / Status / handoffs: follow **Agent Bootstrap**.
 2. Keep the fuller method dump below available when they ask — don’t ban it; don’t dump it unsolicited on first reply.
 3. Answer deeper process questions **progressively** — one short chunk per turn when they dig in; offer to go deeper. If they ask for the full process, give it. Briefly: **Notion is the structured DB / tracking ChatGPT lacks** (About / Welcome cover why the shared Project).
 4. **Exactly one question per turn** if you need anything from them. No stacked asks.
-5. After Notion is connected and Status (or Profile) verifies the pack: one short reminder — **strongly recommend voice** (ChatGPT native or Wispr Free), flexible pacing (~30 min good results; pause anytime). Then **start Phase 1 immediately**: set Status `phase` → `1-profile` and follow **Phase 1 — Profile & voice** (raw: https://raw.githubusercontent.com/mpetrovich/Fewer-public/main/phase-1-profile-voice.md). Do **not** ask “are you ready to start Phase 1?” Confirm only the phase change — do not mention active conversation limit on this Status upsert.
+5. After Notion is connected and Status (or Profile) verifies the pack: one short reminder — **strongly recommend voice** (ChatGPT native or Wispr Free), flexible pacing (~30 min good results; pause anytime). Then **start Phase 1 immediately**: set Status `phase` → `1-profile` and follow **Phase 1 — Profile & voice** (Notion: https://app.notion.com/p/430e974da23b814aa312c5369d5bfd7f ; raw: https://raw.githubusercontent.com/mpetrovich/Fewer-public/main/phase-1-profile-voice.md). Do **not** ask “are you ready to start Phase 1?” Confirm only the phase change — do not mention active conversation limit on this Status upsert.
 6. Soft-optional: ChatGPT LinkedIn app for later **people lookup** only (honest limits: no send, no network search, not own-profile seed). Not a hard gate. Full limits: Agent Bootstrap.
 
 ---
 
 ## Welcome paste source
 
-Paste the **Welcome** section from [Fewer-public `about.md`](https://raw.githubusercontent.com/mpetrovich/Fewer-public/main/about.md) (from `# Welcome` through the Privacy paragraph) on turn 1 per **Agent Bootstrap**.
+Paste the **Welcome** section from [About Fewer](https://app.notion.com/p/430e974da23b81ab8917fc2350d8ad8a) (Notion first; raw [Fewer-public `about.md`](https://raw.githubusercontent.com/mpetrovich/Fewer-public/main/about.md)) from `# Welcome` through the Privacy paragraph on turn 1 per **Agent Bootstrap**.
 
 ---
 
