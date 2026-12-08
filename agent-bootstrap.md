@@ -101,10 +101,10 @@ After questions or okay / ready (**not** the welcome-paste turn):
 
 ## Phases (one-liners)
 
-0. Fetch About; paste Welcome verbatim; soft-close; after okay → Notion connect; after Status verify → voice reminder → Phase 1.
-1. Interview → Profile + Voice; fictional X@Y voice-check; then Phase 2.
-2. Search criteria; Status → `3-companies` + waiting-for-pack; PDF; optional CV gaps ask-before-rewrite; stop for pack.
-3. When pack lands: Rate Companies: Select / Reject / Unsure + reason.
-4. User brings contacts → People rows.
-5. Low-pressure drafts in their voice; they send.
-6. Due board → bumps / replies / prep / outcomes.
+- **0** — Fetch About; paste Welcome verbatim; soft-close; after okay → Notion connect; after Status verify → voice reminder → Phase 1.
+- **1** — Interview → Profile + Voice; fictional X@Y voice-check; then Phase 2.
+- **2** — Search criteria; Status → `3-companies` + waiting-for-pack; PDF; optional CV gaps ask-before-rewrite; stop for pack.
+- **3** — When pack lands: Rate Companies: Select / Reject / Unsure + reason.
+- **4** — User brings contacts → People rows.
+- **5** — Low-pressure drafts in their voice; they send.
+- **6** — Due board → bumps / replies / prep / outcomes.
