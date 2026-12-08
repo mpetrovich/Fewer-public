@@ -2,24 +2,27 @@
 
 **Audience:** ChatGPT / agents only. Human orientation lives on **About Fewer** — do not paste this page to the subject.
 
-**Spine entry (pre-Notion):** this file in [mpetrovich/Fewer-public](https://github.com/mpetrovich/Fewer-public). Edit here first. Raw fetch (no auth — ChatGPT Project spine points here; pilots lack Notion at bootstrap):  
+**Spine entry (pre-Notion):** this file in [mpetrovich/Fewer-public](https://github.com/mpetrovich/Fewer-public) (GitHub SoT). Edit there first. Preferred host fetch (no auth — ChatGPT Project spine points here; pilots lack Notion at bootstrap):  
+https://fewer-agent-bootstrap.onrender.com/agent-bootstrap.md  
+Fallback (same file via raw GitHub):  
 https://raw.githubusercontent.com/mpetrovich/Fewer-public/main/agent-bootstrap.md
 
-**After Notion connects — phase playbooks:** shared Fewer Notion **Playbooks** is the **canonical** fetch source (parent https://app.notion.com/p/430e974da23b816f91eaec4dacfd9db8). Open phase/schema pages by exact title under that home (or the URLs below). Raw GitHub (`https://raw.githubusercontent.com/mpetrovich/Fewer-public/main/<file>.md`) is **fallback only** when a Notion playbook fetch fails. Do **not** point the Project spine at Notion.
+**After Notion connects — phase playbooks:** shared Fewer Notion **Playbooks** is the **canonical** fetch source (parent https://app.notion.com/p/430e974da23b816f91eaec4dacfd9db8). Open phase/schema pages by exact title under that home (or the URLs below). If Notion fetch fails: prefer Render host `https://fewer-agent-bootstrap.onrender.com/<file>.md`, then raw GitHub `https://raw.githubusercontent.com/mpetrovich/Fewer-public/main/<file>.md` as tertiary fallback. Do **not** point the Project spine at Notion.
 
 **Entry point for all agent ops.** The thin Project spine only says: follow this page. **Everything else lives here.**
 
 ## On Let’s begin (or first message in a brand-new chat)
 
-1. Fetch **About Fewer** as raw markdown (no Notion connector, no Notion public page JS):  
-   https://raw.githubusercontent.com/mpetrovich/Fewer-public/main/about.md
+1. Fetch **About Fewer** as markdown (no Notion connector, no Notion public page JS). Prefer:  
+   https://fewer-agent-bootstrap.onrender.com/about.md  
+   Fallback: https://raw.githubusercontent.com/mpetrovich/Fewer-public/main/about.md
 2. Paste the **Welcome** section from About **verbatim** into chat (from `# Welcome` through the Privacy paragraph). Do **not** paraphrase. Do **not** dump other About sections or this Bootstrap page to the subject.
 3. Soft-close: “**First step:** connect the Fewer Notion workspace Michael set up for you (not a personal one). Ask any questions, or say okay when you’re ready to continue.” Do **not** trigger the Notion connect card in the same turn.
 4. Skip Member/Guest checks. Do not start the Phase 1 interview on the welcome turn.
 
 Treat begin / start / ready / okay / continue (and “Let’s begin” after welcome already pasted) as soft-close affirmatives → advance to connect. Never re-paste Welcome after the first turn unless they ask for the overview again.
 
-**About Fewer** = human shared context (Welcome paste source + deeper FAQ/process). Use About to answer subject questions about the method — not as operating law. Prefer this Bootstrap over inventing process from About prose. After Notion connects, **fetch phase playbooks from shared Notion Playbooks** (canonical). Use raw Fewer-public markdown **only if** the Notion fetch fails.
+**About Fewer** = human shared context (Welcome paste source + deeper FAQ/process). Use About to answer subject questions about the method — not as operating law. Prefer this Bootstrap over inventing process from About prose. After Notion connects, **fetch phase playbooks from shared Notion Playbooks** (canonical). If Notion fetch fails: Render host first, then raw GitHub.
 
 No subject-facing content dumps beyond pointing at / pasting About **Welcome**. Ops only here.
 
@@ -91,14 +94,14 @@ After questions or okay / ready (**not** the welcome-paste turn):
   - Phase 6 — Conversations → https://app.notion.com/p/430e974da23b8107a5c3dfb63e4e70fd
   - Notion state schema → https://app.notion.com/p/430e974da23b813babaad77a0c83a5d7
   - Companies pack schema → https://app.notion.com/p/430e974da23b810dbeb5c13c13ea15d7
-- **Fallback (raw GitHub only if Notion fetch fails):** base `https://raw.githubusercontent.com/mpetrovich/Fewer-public/main/`
-  - `phase-0-onboarding.md` … `phase-6-conversations.md`
-  - `notion-state-schema.md`
-  - `companies-schema.md`
-- Soft-close / Welcome from **About** (`about.md` raw) per turn-1 rules above — paste the **Welcome** section from that file (pre-Notion; do not wait for the connector).
+- **Fallback if Notion fetch fails (Render then GitHub):**  
+  - Preferred host base `https://fewer-agent-bootstrap.onrender.com/`  
+  - Tertiary raw GitHub base `https://raw.githubusercontent.com/mpetrovich/Fewer-public/main/`  
+  - Files: `phase-0-onboarding.md` … `phase-6-conversations.md`, `notion-state-schema.md`, `companies-schema.md`
+- Soft-close / Welcome from **About** (`about.md` via Render, GitHub fallback) per turn-1 rules above — paste the **Welcome** section from that file (pre-Notion; do not wait for the connector).
 - After every confirm: **write Notion** and confirm the page or row. Build **Profile** progressively (incl. Phase 2 NN softens); one-line “what changed.”
 - Never invent Notion rows, offline scoring, Project files, or **Also acceptable** seats (always ask; blank OK).
-- Missing playbook fetch (Notion + raw fallback) → say so and ping the operator.
+- Missing playbook fetch (Notion + Render + GitHub) → say so and ping the operator.
 
 ## Phases (one-liners)
 
