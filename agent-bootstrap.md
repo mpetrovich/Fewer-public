@@ -85,9 +85,9 @@ After questions or okay / ready (**not** the welcome-paste turn):
 
 ## Voice-check sample
 
-- When presenting Voice, include a **fictional but representative** “reach out to X at Y” outbound (made-up person/company that fits their seat — tone check, **not** a real live target / not Phase 5 outreach).
-- Keep one fuller sample in the Voice page.
-- If off: ask for real message samples (links preferred; auto-fetch excerpts) and revise.
+- **Default:** derive Tone / Do-don’t from Profile + chat responses. When presenting Voice, include a **fictional but representative** “reach out to X at Y” outbound (made-up person/company that fits their seat — tone check, **not** a real live target / not Phase 5 outreach).
+- Keep one fuller sample in the Voice page when available.
+- If off: revise from chat first. **Optional enhancement only:** ask for real message samples (links preferred; auto-fetch excerpts) to refine — never gate Voice or Phase 5 on pasted outbound samples.
 
 ## Phase 0–2 summary PDF
 

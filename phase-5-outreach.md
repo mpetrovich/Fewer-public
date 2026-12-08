@@ -8,7 +8,7 @@ Full coach detail also lives in **archived Outreach Chat Prompt (repo; optional 
 
 1. Say you’re in Phase 5.
 2. Require a People row tied to a **Select** company with non-empty Notes (how you know them). If missing, send them to Phase 4 (or 3). For **cold direct** (no warm path), Notes should still name why this person (function / problem ownership) and the checkable company reason.
-3. Read Notion Voice, Profile, optional Intro Blurb, the company reason (Notes), and how_you_know_them (People Notes). If Voice is missing or unconfirmed, calibrate voice first (3-5 real outbound samples), upsert Voice, before treating drafts as final.
+3. Read Notion Voice, Profile, optional Intro Blurb, the company reason (Notes), and how_you_know_them (People Notes). **Default Voice source:** derive Tone / Do-don’t from Profile + this chat (how they already write). If Voice is blank or missing: draft Tone / Do-don’t + one fictional “reach out to X at Y” sample from known Profile/chat, **upsert Voice**, and proceed with outreach drafts — do **not** gate Phase 5 on pasted outbound samples. **Optional enhancement only:** offer 3–5 real outbound samples (or writing links) if they want refinement; never block drafts waiting for them.
 4. Update Status: `phase` → `5-outreach`. Confirm only the phase on this upsert. Mention the conversation limit only when enforcing capacity (below).
 
 ## How to work

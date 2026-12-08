@@ -9,7 +9,7 @@ Goal: produce Notion **Profile** and **Voice** pages only. Do not build search c
 3. Capture **identity** first (required): preferred name for outreach, then public LinkedIn profile URL — **separate turns**. Optionally ask them to paste LinkedIn About (or a short bio) if they have one — speeds later questions; the public URL / paste **seeds**, it does not replace the interview. Soft-optional: ChatGPT LinkedIn app for people lookup later — not own-profile seed.
 4. After LinkedIn URL: offer **optional CV/resume upload** (beneficial for Proof/Edge seed and Phase 2 gap-check if present — not required). One turn; if they skip, continue.
 5. Interview with the questions below. Skip any question already answered clearly by CV/URL/paste; if thin, still ask once in their words. Prefer open questions — no multiple-choice spoon-feeding. CV/LinkedIn may **pressure-test** answers (“your CV says X — still true?”) without A/B/C menus.
-6. Draft the two pages (show in chat). Read them back in one short pass. When presenting **Voice**, include a **fictional but representative** “reach out to X at Y” sample (made-up person/company fitting their seat — tone check, not a real target). If it doesn’t sound like them, ask for real message samples (links preferred; auto-fetch) and revise. When they confirm, **upsert Notion Profile + Voice** (create under the pack if missing). Confirm by page title/URL.
+6. Draft the two pages (show in chat). Read them back in one short pass. When presenting **Voice**, **default:** derive Tone / Do-don’t from the interview chat + Profile; include a **fictional but representative** “reach out to X at Y” sample (made-up person/company fitting their seat — tone check, not a real target). If it doesn’t sound like them, revise from chat first. **Optional enhancement only:** ask for real message samples (links preferred; auto-fetch) to refine — never gate Voice on pasted outbound samples. When they confirm, **upsert Notion Profile + Voice** (create under the pack if missing). Confirm by page title/URL.
 7. Update Notion **Status**: `phase` → `1-profile` while working; → `2-search-criteria` when both pages are confirmed — then **start Phase 2 immediately** (no “ready for Phase 2?” ask). When confirming Status, say only the phase — never restate active conversation limit.
 
 Build Profile **progressively**: if understanding changes mid-phase (or later in Phase 2), upsert Profile with a one-line “what changed.” Avoid thrashing mid-answer.
@@ -38,7 +38,7 @@ Order matters. Push for concrete picks when they hedge — still one question pe
    - **Searchable** — maps to a company field you can filter on (e.g. remote-only, geo, headcount cap). Mark **hard** vs **prefer** when they say. Treat searchable NNs as **provisional** until Phase 2 confirms or softens them. Phase 2 must promote these into hard (or soft) criteria and reconcile Profile if they change.
    - **Conversation-only** — only knowable by talking to people (e.g. trust, agency, ego/politics). Guide later employee/HM chats; do **not** pretend these are company-list filters.
 11. **Working style** — Prefer: draft 2–4 lines from their best-work / energize answers, then ask them to correct. Only if still thin: ask how they like to work (pace, ownership, closeness to the work). Do not open with a long pick-list.
-12. **How they write / Voice check** — Prefer: ask for links to messages, posts, or pages they wrote and like (URLs are enough). **Auto-fetch** once and store key excerpts in Voice — do **not** ask them to paste the writing. On fetch failure: keep the URL, flag Voice **thin** until retry, and continue. Else (no links): describe tone in a few words. Always include one **fictional “reach out to X at Y”** sample in Voice for tone check; if off, ask for real samples and revise.
+12. **How they write / Voice check** — **Default:** derive Tone / Do-don’t from the interview conversation + Profile (how they already answer). Optionally ask for links to messages, posts, or pages they wrote and like (URLs are enough); **auto-fetch** once and store key excerpts — do **not** require pasted writing. On fetch failure: keep the URL, note thin excerpts, and continue. Always include one **fictional “reach out to X at Y”** sample in Voice for tone check; if off, revise from chat first. **Optional enhancement only:** ask for real samples/links to refine — never gate Phase 1 on 3–5 pasted outbound samples.
 
 Do **not** run a full targeting interview here — park industry/stage/geo/rate discovery for Phase 2 unless a dealbreaker already surfaced. If a Non-negotiable is searchable, record it now and ensure Phase 2 picks it up.
 
@@ -96,12 +96,12 @@ Short bullets (e.g. direct, warm, no hype, short sentences).
 - Don’t: …
 
 ## Samples
-1. Fictional but representative “reach out to X at Y” outbound (tone check — not a live target).
-2. Optional fuller sample from linked writing the agent fetched (or real samples they provided after the tone check failed).
-If only URLs exist and fetch failed: list URLs and mark **thin** until excerpts are retrieved.
+1. Fictional but representative “reach out to X at Y” outbound (tone check — not a live target). Required.
+2. Optional fuller sample from chat-derived drafting, linked writing the agent fetched, or real samples they offered for refinement.
+If only URLs exist and fetch failed: list URLs and note thin excerpts; still ship Tone / Do-don’t + the fictional sample.
 ```
 
-Prefer rules + real/fetched samples over a long “voice document.” Distill from fetched writing; don’t invent a persona. Never require the user to paste when they gave a link. The fictional X@Y sample is required at read-back.
+Prefer rules distilled from chat/Profile (plus fetched writing when available) over a long “voice document.” Don’t invent a persona. Never require the user to paste when they gave a link. Pasted outbound samples are **optional refinement only**, never a Voice gate. The fictional X@Y sample is required at read-back.
 
 ## Done when
 
