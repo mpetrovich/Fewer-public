@@ -36,7 +36,7 @@ Operator seeds the subject’s Profile Pack + Databases and invites the subject 
 3. Upsert only properties defined here (match the subject’s live pack DBs).
 4. Do not store full message bodies in Notion properties. Short Notes / reasons only.
 5. **Phase-move Status upserts:** update Phase (and Notes if needed). When confirming to the user, say only the new phase — never restate Active conversation limit unless the current phase playbook is enforcing capacity (Phases 3 / 5 / 6).
-6. **People `Company` relation:** on every People upsert, set `Company` to the exact Companies page URL for the Select company currently being worked. Never omit; never invent page ids. Re-fetch and verify the relation resolves before continuing.
+6. **People `Company` relation:** on company-contact upserts, set `Company` to the exact Companies page URL for the Select company currently being worked. Never invent page ids; re-fetch and verify. **Exception:** mutual / connector People rows (plugin path graph) omit `Company`.
 
 ## How ChatGPT finds Status
 
@@ -105,6 +105,7 @@ Companies properties. In chat, the subject still rates **Select** / **Reject** /
 | `Fit` | select | `Select` / `Reject` / `Unsure` (empty = unreviewed). |
 | `Notes` | text | Required once the subject rates (reason). |
 | `LinkedIn Connections` | url | 1st/2nd-degree LinkedIn People-search URL (`…/search/results/people/?currentCompany=%5B%22{id}%22%5D…`), or empty. **Never invent or rebuild this property.** Never substitute `https://www.linkedin.com/company/.../people/`. |
+| `Contacts Captured` | checkbox | **Plugin-only.** Set by the LinkedIn capture extension when it finishes what it can see for this company (including legitimate **zero** contacts). ChatGPT reads it to skip re-asking empty companies; do not set/clear in chat. |
 | `Description`, `Website`, `LinkedIn`, `Location`, `Company Size`, `Stage`, `Industries`, `Review Rank` | various | Operator / pack fields. ChatGPT may read for judgment; do not invent. |
 | `Company Contacts` | relation → People | Optional; keep in sync when useful. |
 
@@ -116,15 +117,16 @@ People properties.
 
 | Property | Type | Rules |
 |---|---|---|
-| `Name` | title | Required. Upsert by Name + Company when no stable person id exists. |
-| `Company` | relation → Companies | **Required on every People upsert.** Must be the exact Companies page URL for the Select company currently being worked (Fit = `Select`). Never leave empty; never invent or guess page ids — copy from the live Companies row. After write, re-fetch and confirm the relation resolves to that company. |
+| `Name` | title | Required. Prefer upsert by **`LinkedIn Profile URL`** when present (plugin + chat); else Name + Company. |
+| `Company` | relation → Companies | **Required for company contacts.** Must be the exact Companies page URL for the Select company currently being worked (Fit = `Select`). Never invent page ids. **Exception:** mutuals / connectors captured by the plugin have **no `Company`** (path-only People rows). |
 | `Role/Title` | text | `""` if unknown. |
-| `LinkedIn Profile URL` | url | Or empty. |
-| `Notes` | text | **How you know them** (required for people chosen for outreach). |
-| `Warmth` | select | `Cold` / `Lukewarm` / `Warm` when assessed; empty = unset. |
+| `LinkedIn Profile URL` | url | Or empty. Stable upsert key when set. |
+| `Degree` | select | `1st` / `2nd` (from LinkedIn search badge). Plugin sets; chat may read for ranking. |
+| `Notes` | text | **How you know them** (required for people chosen for outreach). Plugin never fills. |
+| `Warmth` | select | `Cold` / `Lukewarm` / `Warm` when assessed; empty = unset. Plugin never fills. |
 | `Is Hiring Manager` | checkbox | Optional. |
-| `Connected To` / `Connected By` | relation → People | Optional path graph. |
-| `Conversations` | relation → Conversations | Keep linked when a thread exists. |
+| `Connected To` / `Connected By` | relation → People | Path graph. Connectors `Connected To` company contacts; contacts `Connected By` mutuals. Additive only (grow, don’t replace). |
+| `Conversations` | relation → Conversations | Keep linked when a thread exists. **Not** created at scrape. |
 
 **Pursue** (chat “Select” for a person) = non-empty Notes (how you know them) + Warmth set when known. **Skip** = omit creating a row, or note skip in Notes without opening outreach.
 
@@ -134,7 +136,7 @@ Conversations **Status** options exactly.
 
 | Property | Type | Rules |
 |---|---|---|
-| `Title` | title | e.g. `{Person} for {Company}`. |
+| `Title` | title | Prefer matching **`Auto Title`**. Direct: `{Recipient} at {company}`. Mutual (Recipient is a connector): `{Recipient} for {Company Contact} at {company}`. Company from nested walk `Recipient`/`Company Contact` → People.`Company` → Companies.`Company Name` (prefer Company Contact when set). |
 | `Status` | status | Exactly one value from the list below. Default before send: `To outreach`. |
 | `Recipient` | relation → People | The person messaged (upsert key with company via that person’s Company). |
 | `Company Contact` | relation → People | Optional; target at the company when Recipient is a connector. |
@@ -143,6 +145,8 @@ Conversations **Status** options exactly.
 | `Next Step Date` | date | When a follow-up is dated; clear when Complete. |
 | `Notes` | text | Freeform. When Complete, include outcome kind + one–two lines of what happened (see below). |
 | `Last Updated` | last_edited_time | System-managed. |
+
+**Operator UX (not ChatGPT write targets):** `Recipient Warmth` (rollup), **`Auto Title`** (formula — hidden; nested relation walk; feed for a Notion Set Title automation that copies into `Title`). No Conversations `Company` / company helper rollups.
 
 One conversation per Recipient (person) for a given company path. Upsert the existing row; do not mint duplicates.
 
